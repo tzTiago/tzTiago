@@ -1,15 +1,13 @@
-# Hola, soy Tiago Tahiel Zerpa 🤥
+<h1 align="center"> Hola, soy Tiago 🤥 </h1>
 
-Estudiante de la carrera de Ingenieria Informatica.
-
-Actualmente cursando Sistemas Operativos II.
+<img align="right" src="https://i.ibb.co/1YYqJtQL/1785913796909.png" width="150" />
 
 ### Sobre mi
 
-💻 **Lenguajes:** Me gusta programar en Python🐍 y Java☕.
+- 👨🏽‍💻 Estudiante de **3er Año** de **Ingenieria Informatica** en la Universidad Nacional de Jujuy (UNJu). 
 
-🎮 **Gaming:** En mi tiempo libre juego al Rocket League.
+- 💻 **Lenguajes:** Me gusta programar en Python🐍 y Java☕.
 
-📺 **Series/Anime:** Actualmente viendo Mi Vida.
+- 🤔 **Mi interés principal** son las Matemáticas, y disfruto aplicarlas a la Programación para resolver problemas de forma lógica.
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:45327691@fi.unju.edu.ar)
+📫 Contacto: **tiagozerpa1@gmail.com**
